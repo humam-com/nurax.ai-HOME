@@ -1,0 +1,62 @@
+# Privacy Policy
+
+**Effective Date:** February 7, 2026
+
+**Laeeq Humam** ("we", "our", or "us") operates the **nurax.ai Home** desktop application. We are committed to protecting your privacy and ensuring you have full control over your data.
+
+## 1. Our Commitment to Privacy
+
+The core principle of **nurax.ai Home** is simple: **We do not store your personal user data.**
+
+The application is designed as a utility to help you monitor and manage your own device. Any data generated or processed is done so locally on your machine or transiently for the purpose of real-time monitoring, and is not harvested, stored, or sold by us.
+
+## 2. Information We Do Not Collect
+
+*   **No Personal Identity:** We do not collect your name, email address, phone number, or physical address.
+*   **No Usage Tracking:** We do not track your behavior within the app using third-party analytics services (such as Google Analytics or Mixpanel).
+*   **No Data Mining:** We do not harvest your files, browsing history, or personal content.
+
+## 3. How Data is Processed
+
+The application processes certain system information solely to provide functionality to **you**:
+
+### System Metrics (Hardware Data)
+The app reads technical data such as CPU load, Memory usage, Disk space, and Battery health.
+*   **Purpose:** To display the "System Health" dashboard.
+*   **Storage:** This data is processed in real-time. Historical data (if any) is stored **locally on your device** (in JSON files at `/usr/local/nurax.ai/whileiwork/`) and is not stored on our external servers.
+
+### Network Testing
+The app includes a speed test feature.
+*   **Purpose:** To measure your internet upload and download speeds.
+*   **Data Flow:** The app initiates a connection to speed test endpoints. The results are displayed to you and saved locally for your history records. We do not store these results on our servers.
+
+## 4. Local Data Storage
+
+All persistent data associated with the application is stored locally on your hard drive. You maintain full ownership and control of this data.
+
+**Locations:**
+*   Application logs and Cache: `~/Library/Application Support/nurax.ai Home`
+*   Configuration and History: `/usr/local/nurax.ai`
+
+You can delete these files at any time to remove all local traces of the application.
+
+## 5. Network Communication
+
+The application communicates with a backend server (`nurax-server`) to enable remote management features (like "Remote Support" or "Status Updates").
+*   This communication is strictly operational.
+*   Telemetry sent (e.g., "Device is Online") is ephemeral and used only to show your device status on the dashboard. It is not permanently archived in a user profile database by Laeeq Humam.
+
+## 6. Software Updates
+
+The application periodically checks for updates to ensure you have the latest security patches and features. This process involves querying our update server to check version numbers. No personally identifiable information is transmitted during this check.
+
+## 7. Changes to This Policy
+
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy Policy periodically for any changes.
+
+## 8. Contact Us
+
+If you have any questions about this Privacy Policy, please contact us:
+
+**Laeeq Humam**
+[Insert Contact Email or Link]
